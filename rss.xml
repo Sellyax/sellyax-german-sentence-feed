@@ -5,8 +5,14 @@
     <link>https://Sellyax.github.io/sellyax-german-sentence-feed/</link>
     <description>One German sentence a day at A2 to low-B1 level, with an English translation and grammar tag.</description>
     <language>de</language>
-    <lastBuildDate>Sun, 29 Nov 2026 15:16:29 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 18:43:08 +0000</lastBuildDate>
     <atom:link href="https://Sellyax.github.io/sellyax-german-sentence-feed/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Berlin ist natürlich viel größer als Wigan, aber beide Städte haben trotzdem ihren ganz eigenen Charme.</title>
+      <description><![CDATA[<details><summary>Show translation</summary><br><br><br><br>Berlin is of course much bigger than Wigan, but both cities still have their own particular charm.<br><br>Level: A2 &nbsp;|&nbsp; Grammar: comparative_superlative</details>]]></description>
+      <pubDate>Mon, 30 Nov 2026 06:00:00 +0000</pubDate>
+      <guid isPermaLink="false">2026-11-30-49</guid>
+    </item>
     <item>
       <title>Wir machen am Sonntag ein schönes Picknick im Park, wenn das Wetter dafür schön genug ist.</title>
       <description><![CDATA[<details><summary>Show translation</summary><br><br><br><br>We're having a nice picnic in the park on Sunday, if the weather is nice enough for it.<br><br>Level: A2 &nbsp;|&nbsp; Grammar: wenn_clause</details>]]></description>
@@ -180,12 +186,6 @@
       <description><![CDATA[<details><summary>Show translation</summary><br><br><br><br>She calls her mother almost every evening and then tells her all about her day.<br><br>Level: A2 &nbsp;|&nbsp; Grammar: separable_verbs</details>]]></description>
       <pubDate>Sun, 01 Nov 2026 06:00:00 +0000</pubDate>
       <guid isPermaLink="false">2026-11-01-20</guid>
-    </item>
-    <item>
-      <title>Ich stehe jeden Tag um sieben Uhr auf und mache mir danach sofort einen starken Kaffee.</title>
-      <description><![CDATA[<details><summary>Show translation</summary><br><br><br><br>I get up at seven every day and immediately make myself a strong coffee afterwards.<br><br>Level: A2 &nbsp;|&nbsp; Grammar: separable_verbs</details>]]></description>
-      <pubDate>Sat, 31 Oct 2026 06:00:00 +0000</pubDate>
-      <guid isPermaLink="false">2026-10-31-19</guid>
     </item>
   </channel>
 </rss>
