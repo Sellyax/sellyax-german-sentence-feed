@@ -5,8 +5,14 @@
     <link>https://Sellyax.github.io/sellyax-german-sentence-feed/</link>
     <description>One kettlebell movement a day with a short coaching cue.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 29 Nov 2026 15:26:48 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 18:58:32 +0000</lastBuildDate>
     <atom:link href="https://Sellyax.github.io/sellyax-german-sentence-feed/kettlebell.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Figure 8</title>
+      <description><![CDATA[Pass the bell between and around your legs in a smooth figure-eight pattern.<br><br>Category: complex &nbsp;|&nbsp; Level: beginner]]></description>
+      <pubDate>Mon, 30 Nov 2026 06:10:00 +0000</pubDate>
+      <guid isPermaLink="false">2026-11-30-39</guid>
+    </item>
     <item>
       <title>Around the World</title>
       <description><![CDATA[Pass the bell around your waist, keeping your core braced throughout.<br><br>Category: complex &nbsp;|&nbsp; Level: beginner]]></description>
@@ -180,12 +186,6 @@
       <description><![CDATA[Stand up out of the squat and press the bell overhead in one smooth motion.<br><br>Category: squat &nbsp;|&nbsp; Level: intermediate]]></description>
       <pubDate>Sun, 01 Nov 2026 06:10:00 +0000</pubDate>
       <guid isPermaLink="false">2026-11-01-10</guid>
-    </item>
-    <item>
-      <title>Cossack Squat</title>
-      <description><![CDATA[Shift your weight to one side and sit back while keeping the other leg straight.<br><br>Category: squat &nbsp;|&nbsp; Level: intermediate]]></description>
-      <pubDate>Sat, 31 Oct 2026 06:10:00 +0000</pubDate>
-      <guid isPermaLink="false">2026-10-31-9</guid>
     </item>
   </channel>
 </rss>
