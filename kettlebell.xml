@@ -5,8 +5,14 @@
     <link>https://Sellyax.github.io/sellyax-german-sentence-feed/</link>
     <description>One kettlebell movement a day with a short coaching cue.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 30 Nov 2026 18:58:32 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 02:03:37 +0000</lastBuildDate>
     <atom:link href="https://Sellyax.github.io/sellyax-german-sentence-feed/kettlebell.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Devil's Press</title>
+      <description><![CDATA[Burpee down, then swing the bells up into an overhead press.<br><br>Category: complex &nbsp;|&nbsp; Level: advanced]]></description>
+      <pubDate>Wed, 02 Dec 2026 06:10:00 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-02-40</guid>
+    </item>
     <item>
       <title>Figure 8</title>
       <description><![CDATA[Pass the bell between and around your legs in a smooth figure-eight pattern.<br><br>Category: complex &nbsp;|&nbsp; Level: beginner]]></description>
@@ -180,12 +186,6 @@
       <description><![CDATA[Brace your core and press straight up without leaning back.<br><br>Category: press &nbsp;|&nbsp; Level: beginner]]></description>
       <pubDate>Mon, 02 Nov 2026 06:10:00 +0000</pubDate>
       <guid isPermaLink="false">2026-11-02-11</guid>
-    </item>
-    <item>
-      <title>Squat to Press</title>
-      <description><![CDATA[Stand up out of the squat and press the bell overhead in one smooth motion.<br><br>Category: squat &nbsp;|&nbsp; Level: intermediate]]></description>
-      <pubDate>Sun, 01 Nov 2026 06:10:00 +0000</pubDate>
-      <guid isPermaLink="false">2026-11-01-10</guid>
     </item>
   </channel>
 </rss>
