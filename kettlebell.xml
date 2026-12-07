@@ -5,8 +5,14 @@
     <link>https://Sellyax.github.io/sellyax-german-sentence-feed/</link>
     <description>One kettlebell movement a day with a short coaching cue.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 06 Dec 2026 15:32:22 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 19:03:08 +0000</lastBuildDate>
     <atom:link href="https://Sellyax.github.io/sellyax-german-sentence-feed/kettlebell.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Two-Hand Swing</title>
+      <description><![CDATA[Hike the bell back like a football snap, then snap your hips forward hard.<br><br>Category: hinge &nbsp;|&nbsp; Level: beginner]]></description>
+      <pubDate>Mon, 07 Dec 2026 06:10:00 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-07-5</guid>
+    </item>
     <item>
       <title>Good Morning</title>
       <description><![CDATA[Keep a soft bend in the knees and hinge forward with a flat back.<br><br>Category: hinge &nbsp;|&nbsp; Level: intermediate]]></description>
@@ -180,12 +186,6 @@
       <description><![CDATA[Hinge forward with a flat back and pull the bell to your hip.<br><br>Category: pull &nbsp;|&nbsp; Level: beginner]]></description>
       <pubDate>Sat, 07 Nov 2026 06:10:00 +0000</pubDate>
       <guid isPermaLink="false">2026-11-07-16</guid>
-    </item>
-    <item>
-      <title>Thruster</title>
-      <description><![CDATA[Squat down, then use the upward drive to press the bell overhead.<br><br>Category: press &nbsp;|&nbsp; Level: intermediate]]></description>
-      <pubDate>Fri, 06 Nov 2026 06:10:00 +0000</pubDate>
-      <guid isPermaLink="false">2026-11-06-15</guid>
     </item>
   </channel>
 </rss>
