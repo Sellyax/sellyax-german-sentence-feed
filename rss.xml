@@ -5,8 +5,14 @@
     <link>https://Sellyax.github.io/sellyax-german-sentence-feed/</link>
     <description>One German sentence a day at A2 to low-B1 level, with an English translation and grammar tag.</description>
     <language>de</language>
-    <lastBuildDate>Tue, 08 Dec 2026 17:52:22 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 20:14:04 +0000</lastBuildDate>
     <atom:link href="https://Sellyax.github.io/sellyax-german-sentence-feed/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Wir werden in ungefähr einer Stunde am Flughafen ankommen, wenn der Verkehr auf der Autobahn normal bleibt.</title>
+      <description><![CDATA[<details><summary>Show translation</summary><br><br><br><br>We'll arrive at the airport in about an hour, if the traffic on the motorway stays normal.<br><br>Level: A2 &nbsp;|&nbsp; Grammar: future_werden</details>]]></description>
+      <pubDate>Wed, 09 Dec 2026 06:00:00 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-09-57</guid>
+    </item>
     <item>
       <title>Es wird laut der Vorhersage morgen den ganzen Nachmittag ziemlich stark regnen, also nimm besser einen Schirm mit.</title>
       <description><![CDATA[<details><summary>Show translation</summary><br><br><br><br>According to the forecast, it's going to rain quite heavily all afternoon tomorrow, so better take an umbrella.<br><br>Level: A2 &nbsp;|&nbsp; Grammar: future_werden</details>]]></description>
@@ -180,12 +186,6 @@
       <description><![CDATA[<details><summary>Show translation</summary><br><br><br><br>She hasn't been feeling particularly well for a few days, so she's staying home today.<br><br>Level: A2 &nbsp;|&nbsp; Grammar: reflexive_verbs</details>]]></description>
       <pubDate>Mon, 09 Nov 2026 06:00:00 +0000</pubDate>
       <guid isPermaLink="false">2026-11-09-28</guid>
-    </item>
-    <item>
-      <title>Wir treffen uns morgen um acht Uhr vor dem Bahnhof und fahren dann zusammen weiter.</title>
-      <description><![CDATA[<details><summary>Show translation</summary><br><br><br><br>We're meeting at eight o'clock tomorrow in front of the station and travelling on together from there.<br><br>Level: A2 &nbsp;|&nbsp; Grammar: reflexive_verbs</details>]]></description>
-      <pubDate>Sun, 08 Nov 2026 06:00:00 +0000</pubDate>
-      <guid isPermaLink="false">2026-11-08-27</guid>
     </item>
   </channel>
 </rss>
