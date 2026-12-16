@@ -5,8 +5,14 @@
     <link>https://Sellyax.github.io/sellyax-german-sentence-feed/</link>
     <description>One kettlebell movement a day with a short coaching cue.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 15 Dec 2026 01:22:10 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 02:11:57 +0000</lastBuildDate>
     <atom:link href="https://Sellyax.github.io/sellyax-german-sentence-feed/kettlebell.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Bottoms-Up Press</title>
+      <description><![CDATA[Grip the handle tight and press slowly to keep the bell from tipping.<br><br>Category: press &nbsp;|&nbsp; Level: advanced]]></description>
+      <pubDate>Wed, 16 Dec 2026 06:10:00 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-16-13</guid>
+    </item>
     <item>
       <title>Push Press</title>
       <description><![CDATA[Dip slightly at the knees, then drive up and press the bell overhead.<br><br>Category: press &nbsp;|&nbsp; Level: intermediate]]></description>
@@ -180,12 +186,6 @@
       <description><![CDATA[Lock the bell out overhead and walk while keeping your ribs pulled down.<br><br>Category: carry &nbsp;|&nbsp; Level: intermediate]]></description>
       <pubDate>Sun, 15 Nov 2026 06:10:00 +0000</pubDate>
       <guid isPermaLink="false">2026-11-15-24</guid>
-    </item>
-    <item>
-      <title>Rack Carry</title>
-      <description><![CDATA[Hold the bell at your shoulder and walk without letting it drift outward.<br><br>Category: carry &nbsp;|&nbsp; Level: intermediate]]></description>
-      <pubDate>Sat, 14 Nov 2026 06:10:00 +0000</pubDate>
-      <guid isPermaLink="false">2026-11-14-23</guid>
     </item>
   </channel>
 </rss>
