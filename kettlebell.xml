@@ -5,8 +5,14 @@
     <link>https://Sellyax.github.io/sellyax-german-sentence-feed/</link>
     <description>One kettlebell movement a day with a short coaching cue.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 19 Dec 2026 11:53:06 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 11:58:32 +0000</lastBuildDate>
     <atom:link href="https://Sellyax.github.io/sellyax-german-sentence-feed/kettlebell.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Renegade Row</title>
+      <description><![CDATA[Hold a plank on the bells and row one up without twisting your hips.<br><br>Category: pull &nbsp;|&nbsp; Level: advanced]]></description>
+      <pubDate>Sun, 20 Dec 2026 06:10:00 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-20-17</guid>
+    </item>
     <item>
       <title>Bent-Over Row</title>
       <description><![CDATA[Hinge forward with a flat back and pull the bell to your hip.<br><br>Category: pull &nbsp;|&nbsp; Level: beginner]]></description>
@@ -180,12 +186,6 @@
       <description><![CDATA[Circle the bell around your head, keeping your core tight and ribs down.<br><br>Category: core &nbsp;|&nbsp; Level: beginner]]></description>
       <pubDate>Thu, 19 Nov 2026 06:10:00 +0000</pubDate>
       <guid isPermaLink="false">2026-11-19-28</guid>
-    </item>
-    <item>
-      <title>Plank Pull-Through</title>
-      <description><![CDATA[In a plank, drag the bell under your body from side to side.<br><br>Category: core &nbsp;|&nbsp; Level: intermediate]]></description>
-      <pubDate>Wed, 18 Nov 2026 06:10:00 +0000</pubDate>
-      <guid isPermaLink="false">2026-11-18-27</guid>
     </item>
   </channel>
 </rss>
