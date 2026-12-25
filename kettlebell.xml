@@ -5,8 +5,14 @@
     <link>https://Sellyax.github.io/sellyax-german-sentence-feed/</link>
     <description>One kettlebell movement a day with a short coaching cue.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 24 Dec 2026 13:41:01 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 13:32:17 +0000</lastBuildDate>
     <atom:link href="https://Sellyax.github.io/sellyax-german-sentence-feed/kettlebell.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Suitcase Carry</title>
+      <description><![CDATA[Carry one bell at your side and resist leaning toward it.<br><br>Category: carry &nbsp;|&nbsp; Level: beginner]]></description>
+      <pubDate>Fri, 25 Dec 2026 06:10:00 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-25-22</guid>
+    </item>
     <item>
       <title>Farmer's Carry</title>
       <description><![CDATA[Hold a bell in each hand and walk tall with your shoulders back.<br><br>Category: carry &nbsp;|&nbsp; Level: beginner]]></description>
@@ -180,12 +186,6 @@
       <description><![CDATA[Pull the bell up close and let it rotate softly into the rack position.<br><br>Category: ballistic &nbsp;|&nbsp; Level: intermediate]]></description>
       <pubDate>Tue, 24 Nov 2026 06:10:00 +0000</pubDate>
       <guid isPermaLink="false">2026-11-24-33</guid>
-    </item>
-    <item>
-      <title>Alternating Swing</title>
-      <description><![CDATA[Switch hands at the top of the swing without breaking your rhythm.<br><br>Category: ballistic &nbsp;|&nbsp; Level: intermediate]]></description>
-      <pubDate>Mon, 23 Nov 2026 06:10:00 +0000</pubDate>
-      <guid isPermaLink="false">2026-11-23-32</guid>
     </item>
   </channel>
 </rss>
