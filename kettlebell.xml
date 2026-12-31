@@ -5,8 +5,14 @@
     <link>https://Sellyax.github.io/sellyax-german-sentence-feed/</link>
     <description>One kettlebell movement a day with a short coaching cue.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 30 Dec 2026 14:04:18 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 14:19:21 +0000</lastBuildDate>
     <atom:link href="https://Sellyax.github.io/sellyax-german-sentence-feed/kettlebell.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Halo</title>
+      <description><![CDATA[Circle the bell around your head, keeping your core tight and ribs down.<br><br>Category: core &nbsp;|&nbsp; Level: beginner]]></description>
+      <pubDate>Thu, 31 Dec 2026 06:10:00 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-31-28</guid>
+    </item>
     <item>
       <title>Plank Pull-Through</title>
       <description><![CDATA[In a plank, drag the bell under your body from side to side.<br><br>Category: core &nbsp;|&nbsp; Level: intermediate]]></description>
@@ -180,12 +186,6 @@
       <description><![CDATA[Pass the bell between and around your legs in a smooth figure-eight pattern.<br><br>Category: complex &nbsp;|&nbsp; Level: beginner]]></description>
       <pubDate>Mon, 30 Nov 2026 06:10:00 +0000</pubDate>
       <guid isPermaLink="false">2026-11-30-39</guid>
-    </item>
-    <item>
-      <title>Around the World</title>
-      <description><![CDATA[Pass the bell around your waist, keeping your core braced throughout.<br><br>Category: complex &nbsp;|&nbsp; Level: beginner]]></description>
-      <pubDate>Sun, 29 Nov 2026 06:10:00 +0000</pubDate>
-      <guid isPermaLink="false">2026-11-29-38</guid>
     </item>
   </channel>
 </rss>
